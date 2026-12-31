@@ -21,27 +21,42 @@
 （以下、それぞれ「本アプリ」）における利用者情報の取り扱いについて定めるものです。</p>
 
 <h2>個人情報の収集について</h2>
-<p>本アプリは、個人情報を含む<strong>いかなる利用者データも収集したり、端末の外へ送信したりしません</strong>。
+<p>開発者は、本アプリを通じて<strong>個人情報を含むいかなる利用者データも収集しません</strong>。
+利用者データを受け取るための開発者のサーバも設けていません。
+点々棒のランキング機能（下記）を使う場合を除き、本アプリが利用者データを端末の外へ送信することはありません。
 端末内に保存する情報は、下記「端末内に保存する情報」のとおりです。</p>
 
+<h2>点々棒のランキング機能について（バージョン 1.5.0 以降）</h2>
+<p>点々棒は、Apple の Game Center を使ったランキング機能を備えています。
+利用は任意で、ホーム画面の「ランキング」を初めて押すまで Game Center との通信は行いません。</p>
+<p>Game Center にサインインしてランキングを利用すると、<strong>貯めたコインの枚数（累計・週間）</strong>が
+Apple に送信され、Game Center のニックネーム等とともにランキングに表示されます。
+また、アプリを入れ直したときにコインを元に戻すため、ランキングにあるご自身の記録を読み込みます。
+Game Center で扱われる情報には、Apple のプライバシーポリシーが適用されます。</p>
+<p>サインインしない場合、コインの枚数は送信されず、ランキング以外のすべての機能をご利用いただけます。</p>
+
 <h2>通信について</h2>
-<p>本アプリは<strong>ネットワーク通信を一切行いません</strong>。
-すべての機能は端末内で完結し、オフラインで動作します。</p>
+<p>砂山棒と銀河楽譜は<strong>ネットワーク通信を一切行いません</strong>。
+点々棒が行う通信は、上記の Game Center に関するものだけです。
+それ以外のすべての機能は端末内で完結し、オフラインで動作します。</p>
 
 <h2>トラッキング・広告について</h2>
-<p>本アプリは、トラッキングを行わず、広告の表示や第三者への情報提供もありません。
+<p>本アプリは、トラッキングを行わず、広告の表示もありません。
+上記の Game Center への送信を除き、第三者への情報提供も行いません。
 外部の分析ツールや広告 SDK は使用していません。</p>
 
 <h2>端末内に保存する情報</h2>
 <p>「遊び方画面を表示済みかどうか」のフラグ等、アプリの動作に必要な最小限の
 設定情報のみを端末内（UserDefaults）に保存します。</p>
+<p>点々棒では、このほかにレベルの進み具合、コインの枚数と、ランキングを利用した場合は
+Game Center のプレイヤーを見分けるための識別子を端末内（UserDefaults）に保存します。</p>
 <p>砂山棒では、このほかに対戦記録（対戦した日時、CPU 対戦かふたりで対戦か、CPU の強さ、
 両者の得点、勝敗と終わり方）を端末内のファイルに保存し、記録画面での表示に使います。
 対戦記録はアプリの記録画面からいつでも消去できます。</p>
 <p>銀河楽譜では、このほかに自分で録音した曲（最大3曲。題名、テンポ、作成日時と、弾いた音の高さ・タイミング・長さ）を
 端末内のファイルに保存し、曲一覧と再生に使います。録音は音声ではなく音符のデータで、マイクは使いません。
 録音した曲は曲一覧からいつでも削除できます。</p>
-<p>これらの情報が端末の外へ送信されることはありません。</p>
+<p>点々棒のランキングで送信するコインの枚数を除き、これらの情報が端末の外へ送信されることはありません。</p>
 
 <h2>お問い合わせ</h2>
 <p>本アプリおよび本ポリシーに関するお問い合わせは、以下までお願いします。</p>
@@ -49,9 +64,15 @@
 
 <h2>Summary in English</h2>
 <p>This policy covers the iOS apps "Tentenbou", "Sand Stick - Topple Duel" and "Galactic Score - Spiral Keys".
-None of these apps collects, stores off the device, or transmits any user data. They make no network
-connections, show no ads, and include no analytics or tracking. Only minimal settings are kept
-on the device; Sand Stick also keeps your game records (date, mode, CPU level, scores, result)
+The developer does not collect any user data through these apps and runs no server to receive it.
+The apps show no ads and include no analytics or tracking. Sand Stick and Galactic Score make no network
+connections. Tentenbou (version 1.5.0 and later) offers optional rankings through Apple's Game Center:
+it does not contact Game Center until you first tap Rankings. If you sign in, your coin counts (total and weekly)
+are sent to Apple and shown in the rankings with your Game Center nickname, and your own ranking entry is read back to
+restore your coins after reinstalling. Apple's privacy policy applies to Game Center. Without signing in,
+nothing is sent and everything except the rankings works.
+Only minimal settings are kept on the device; Tentenbou also keeps your level, coins and, if you use the
+rankings, an identifier for your Game Center player. Sand Stick also keeps your game records (date, mode, CPU level, scores, result)
 on the device to show them on the Records screen, and you can delete them at any time.
 Galactic Score keeps the songs you record (up to three: title, tempo, date, and the pitch, timing and
 length of each note you played) on the device. Recordings are note data, not audio; the microphone is
@@ -62,6 +83,7 @@ Contact: mironka2@icloud.com</p>
 <p>制定日: 2026年7月11日<br>
 改定日: 2026年10月10日（砂山棒を追加）<br>
 改定日: 2026年10月17日（銀河楽譜を追加）<br>
+改定日: 2026年12月31日（点々棒のランキング機能を追加）<br>
 点々棒（Tentenbou）・砂山棒（Sand Stick）・銀河楽譜（Galactic Score）開発者</p>
 </footer>
 </body>
